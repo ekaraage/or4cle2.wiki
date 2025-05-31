@@ -1,0 +1,6 @@
+## 運用
+- local では git pull したあと bundle をし、適宜 sudo apt install libvipsなどすると動くと思います
+
+## 開発するうえで
+- リリース時は release/YYYYMMDD って名前のブランチを作ってそっちにコミットをいろいろくっつけようと思います。
+- feature/hogehoge で書いて、 main に merge が普通の流れにしましょう
