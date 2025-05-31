@@ -4,3 +4,4 @@
 ## 開発するうえで
 - リリース時は release/YYYYMMDD って名前のブランチを作ってそっちにコミットをいろいろくっつけようと思います。
 - feature/hogehoge で書いて、 main に merge が普通の流れにしましょう
+- CIこけててもpushできるのですが、rubocopとhaml-lintをかけてくれるとめっちゃうれしい
